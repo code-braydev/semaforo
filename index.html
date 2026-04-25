@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              night: '#050816',
+              panel: 'rgba(15, 23, 42, 0.72)',
+            },
+            boxShadow: {
+              soft: '0 24px 70px rgba(2, 6, 23, 0.36)',
+            },
+          },
+        },
+      }
+    </script>
+    <title>Semáforo Vue</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/index.js"></script>
+  </body>
+</html>
